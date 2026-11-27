@@ -1,13 +1,20 @@
 # SigmaOS-onlyoffice
 
-SigmaOS OnlyOffice integration.
+OnlyOffice Document Server integration and editor session builder in Rust for SigmaOS.
 
-## See Also
+## Features
 
-Related SigmaOS **Office** repositories:
+- Document type inference (`word`, `cell`, `slide`) from file extensions
+- Document key validation (alphanumeric, `-`, `_`, max 128 chars)
+- Document Server editor configuration JSON builder
 
-- [SigmaOS-betteroffice](../SigmaOS-betteroffice/README.md) — SigmaOS BetterOffice suite
-- [SigmaOS-genoffice](../SigmaOS-genoffice/README.md) — SigmaOS GenOffice document suite
-- [SigmaOS-iloveapi](../SigmaOS-iloveapi/README.md) — SigmaOS iLoveAPI / PDF & media utilities
-- [SigmaOS-libreoffice](../SigmaOS-libreoffice/README.md) — SigmaOS LibreOffice integration
-- [SigmaOS-craft](../SigmaOS-craft/README.md) — SigmaOS Craft creative & productivity suite
+## Usage
+
+```bash
+cargo run -- editor-config report.docx
+cargo test
+```
+
+## License
+
+GPL-3.0-or-later

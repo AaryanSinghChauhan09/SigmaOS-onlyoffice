@@ -1,0 +1,6 @@
+[component]
+name = "SigmaOS-onlyoffice"
+description = "OnlyOffice Document Server integration and editor session builder in Rust"
+category = "office"
+license = "GPL-3.0-or-later"
+language = "rust"
