@@ -1,6 +1,6 @@
 ---
 name: sigmaos-onlyoffice-maintenance
-description: Maintain SigmaOS-onlyoffice (system): SigmaOS integration for ONLYOFFICE editors: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-onlyoffice (system): SigmaOS integration for ONLYOFFICE editors: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-onlyoffice Maintenance & Parity Skill
