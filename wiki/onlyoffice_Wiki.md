@@ -1,50 +1,32 @@
-# SigmaOS-SigmaOS-onlyoffice Component Wiki
+# SigmaOS-onlyoffice Component Wiki
 
-## Overview
-SigmaOS-SigmaOS-onlyoffice provides onlyoffice component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS integration for ONLYOFFICE editors: package management, config deployment, and CLI helpers
 
-## Principles
-- Single Responsibility
-- SigmaOS-onlyoffice Abstraction
-- Fail-Fast on SigmaOS-onlyoffice Initialization Errors
-- Deterministic SigmaOS-onlyoffice Setup
-- Clear Abstraction Over SigmaOS-onlyoffice APIs
-- Composition over Inheritance for SigmaOS-onlyoffice extensions
+## Component contract
 
-## Architecture
-SigmaOS-SigmaOS-onlyoffice follows a SigmaOS-onlyoffice pattern:
-- **SigmaOS-onlyoffice Core**: Provides SigmaOS-onlyoffice support, SigmaOS-onlyoffice management, and SigmaOS-onlyoffice tracking
-- **Management**: Supports SigmaOS-onlyoffice management, SigmaOS-onlyoffice configuration, and SigmaOS-onlyoffice lifecycle
-- **Tracking**: Supports SigmaOS-onlyoffice status, SigmaOS-onlyoffice tracking, and SigmaOS-onlyoffice lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-onlyoffice configurations or unsupported SigmaOS-onlyoffice types
+- **Provides:** app-manager:onlyoffice
+- **Maturity:** Implemented
+- **Language:** shell
 
-## API
-The component provides the following public APIs:
--  - Manage a SigmaOS-onlyoffice by given configuration
--  - Register a SigmaOS-onlyoffice by given name
--  - Get SigmaOS-onlyoffice status and SigmaOS-onlyoffice availability
--  - Track SigmaOS-onlyoffice management and SigmaOS-onlyoffice tracking
-- Error types for SigmaOS-onlyoffice failure scenarios or unsupported SigmaOS-onlyoffice types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-onlyoffice configuration
-2. **Act**: Execute the code under test (SigmaOS-onlyoffice init, SigmaOS-onlyoffice management)
-3. **Assert**: Verify the expected SigmaOS-onlyoffice results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-Example:
+## Development & verification
 
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-onlyoffice-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
 
-## Development
-- Follows Rust best practices with 
-- SigmaOS-onlyoffice initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-onlyoffice failure scenarios
-- Unit tests provided for SigmaOS-onlyoffice management and configuration
-- Integration tests for full SigmaOS-onlyoffice system with actual SigmaOS-onlyoffice integration
+## See Also
 
-## TODO
-- Add support for additional SigmaOS-onlyoffice types
-- Expand SigmaOS-onlyoffice capabilities (SigmaOS-onlyoffice features, SigmaOS-onlyoffice configurations, SigmaOS-onlyoffice tracking)
-- Add lifecycle features (SigmaOS-onlyoffice tracking, SigmaOS-onlyoffice lifecycle, SigmaOS-onlyoffice propagation)
-- Create integration tests with actual SigmaOS-onlyoffice systems and SigmaOS-onlyoffice integration
-- Implement SigmaOS-onlyoffice persistence and SigmaOS-onlyoffice state management
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
