@@ -4,7 +4,7 @@ SigmaOS integration for ONLYOFFICE editors: package management, config deploymen
 
 ## Component contract
 
-- **Provides:** app-manager:onlyoffice
+- **Provides:** `app-manager:onlyoffice`
 - **Maturity:** Implemented
 - **Language:** shell
 
