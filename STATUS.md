@@ -17,7 +17,7 @@
 
 ## 2. Connection Status (SigmaOS Fleet Interconnectivity)
 
-- **Provides:** `app-manager:onlyoffice`
+- **Provides:** app-manager:onlyoffice
 - **Consolidation / Suite Status:** Consolidated into suite `office` (`SigmaOS-office`)
 - **Fleet Control Plane (`SigmaOS`):** `tools-sigmaos.sh` Present · `AGENTS.md` Present · `COMPONENTS.toml` Registered
 - **GitHub Wiki Staging (`wiki/`):** Present & Clean
