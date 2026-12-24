@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-onlyoffice (system, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-onlyoffice (system, Shell).
 ---
 
 # SigmaOS-onlyoffice — Debian & Linux Mint Parity Skill
